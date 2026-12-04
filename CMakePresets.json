@@ -41,6 +41,7 @@
                 "CMAKE_C_COMPILER": "$env{WATCOM}\\binnt64\\wcl.exe",
                 "CMAKE_CXX_COMPILER": "$env{WATCOM}\\binnt64\\wcl.exe",
                 "CMAKE_SYSTEM_PROCESSOR": "I86",
+                "TARGET_ARCHITECTURE": "i86",
                 "CMAKE_WATCOM_RUNTIME_LIBRARY": "SingleThreaded"
             }
         },
@@ -53,6 +54,7 @@
                 "CMAKE_C_COMPILER": "$env{WATCOM}\\binnt64\\wcl386.exe",
                 "CMAKE_CXX_COMPILER": "$env{WATCOM}\\binnt64\\wcl386.exe",
                 "CMAKE_SYSTEM_PROCESSOR": "X86",
+                "TARGET_ARCHITECTURE": "x86",
                 "CMAKE_WATCOM_RUNTIME_LIBRARY": "MultiThreaded"
             }
         },
@@ -158,7 +160,8 @@
             "binaryDir": "${sourceDir}/target/msvc141-nt5.1-x86",
             "architecture": "Win32",
             "cacheVariables": {
-                "TARGET_SYSTEM": "nt5.1"
+                "TARGET_SYSTEM": "nt5.1",
+                "TARGET_ARCHITECTURE": "x86"
             }
         },
         {
@@ -169,7 +172,8 @@
             "binaryDir": "${sourceDir}/target/msvc141-nt5.2-x64",
             "architecture": "x64",
             "cacheVariables": {
-                "TARGET_SYSTEM": "nt5.2"
+                "TARGET_SYSTEM": "nt5.2",
+                "TARGET_ARCHITECTURE": "x64"
             }
         },
         {

@@ -318,7 +318,7 @@
         {
             "name": "msvc145-nt10.0-x64",
             "displayName": "Windows NT 10.0 (x64)",
-            "description": "Configure MSVC (v14.4) for Windows NT 10.0 (x64)",
+            "description": "Configure MSVC (v14.5) for Windows NT 10.0 (x64)",
             "inherits": "msvc145-nt10.0",
             "binaryDir": "${sourceDir}/target/msvc145-nt10.0-x64",
             "architecture": "x64",
@@ -329,7 +329,7 @@
         {
             "name": "msvc145-nt10.0-arm64",
             "displayName": "Windows NT 10.0 (ARM64)",
-            "description": "Configure MSVC (v14.4) for Windows NT 10.0 (ARM64)",
+            "description": "Configure MSVC (v14.5) for Windows NT 10.0 (ARM64)",
             "inherits": "msvc145-nt10.0",
             "binaryDir": "${sourceDir}/target/msvc145-nt10.0-arm64",
             "architecture": "arm64",
@@ -684,28 +684,28 @@
             "configuration": "Release",
             "configurePreset": "msvc145-nt10.0-x64",
             "displayName": "Release",
-            "description": "Build with MSVC (v14.4) for Windows NT 10.0 (x64)"
+            "description": "Build with MSVC (v14.5) for Windows NT 10.0 (x64)"
         },
         {
             "name": "msvc145-nt10.0-x64-debug",
             "configuration": "Debug",
             "configurePreset": "msvc145-nt10.0-x64",
             "displayName": "Debug",
-            "description": "Build with MSVC (v14.4) for Windows NT 10.0 (x64)"
+            "description": "Build with MSVC (v14.5) for Windows NT 10.0 (x64)"
         },
         {
             "name": "msvc145-nt10.0-arm64-release",
             "configuration": "Release",
             "configurePreset": "msvc145-nt10.0-arm64",
             "displayName": "Release",
-            "description": "Build with MSVC (v14.4) for Windows NT 10.0 (ARM64)"
+            "description": "Build with MSVC (v14.5) for Windows NT 10.0 (ARM64)"
         },
         {
             "name": "msvc145-nt10.0-arm64-debug",
             "configuration": "Debug",
             "configurePreset": "msvc145-nt10.0-arm64",
             "displayName": "Debug",
-            "description": "Build with MSVC (v14.4) for Windows NT 10.0 (ARM64)"
+            "description": "Build with MSVC (v14.5) for Windows NT 10.0 (ARM64)"
         },
         {
             "name": "aclang17-darwin24.6-x64-debug",
